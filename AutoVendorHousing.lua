@@ -211,7 +211,7 @@ local function CreateDestroyButton()
     end
     destroyButton = CreateFrame("Button", "AutoVendorHousingDestroyButton", MerchantFrame, "UIPanelButtonTemplate")
     destroyButton:SetSize(170, 22)
-    destroyButton:SetPoint("TOPLEFT", MerchantFrame, "BOTTOMLEFT", 4, -4)
+    destroyButton:SetPoint("TOPLEFT", MerchantFrame, "BOTTOMLEFT", 4, -32)
     destroyButton:SetScript("OnClick", DestroyNextUnsellableHousingItem)
     destroyButton:SetScript("OnEnter", DestroyButton_OnEnter)
     destroyButton:SetScript("OnLeave", DestroyButton_OnLeave)

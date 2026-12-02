@@ -1,5 +1,11 @@
 # AutoVendorHousing
 
+## [v12.1.7](https://github.com/kedearian/AutoVendorHousing/tree/v12.1.7) (2026-12-01)
+[Full Changelog](https://github.com/kedearian/AutoVendorHousing/compare/v12.1.5...v12.1.7) [Previous Releases](https://github.com/kedearian/AutoVendorHousing/releases)
+
+- chore: update Retail interface target to WoW 12.1.7 (`120107`)
+- fix: move the destroy housing item button below the merchant tabs so it is no longer hidden behind them
+
 ## [v12.1.0_public](https://github.com/kedearian/AutoVendorHousing/tree/v12.1.0_public) (2026-08-29)
 [Full Changelog](https://github.com/kedearian/AutoVendorHousing/commits/v12.1.0_public) [Previous Releases](https://github.com/kedearian/AutoVendorHousing/releases)
 
